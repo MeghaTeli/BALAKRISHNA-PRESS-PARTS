@@ -138,42 +138,51 @@ const GalleryItem = ({ title, description, index }) => (
 
 // Data for the detailed tables (omitted for brevity)
 const unit1Equipment = [
-    { type: 'Power Press', spec: '150T', make: 'Local', qty: '2' },
-    { type: 'Power Press', spec: '100T', make: 'Local', qty: '1' },
-    { type: 'Pneumatic Press', spec: '300T', make: 'Schuler', qty: '1' },
-    { type: 'Pneumatic Press', spec: '200T', make: 'Schuler', qty: '2' },
-    { type: 'Power Press', spec: '80T', make: 'Local', qty: '3' },
-    { type: 'CNC Machining Center', spec: 'VMC 850', make: 'Haas', qty: '2' },
-    { type: 'CNC Lathe', spec: 'Chuck 200mm', make: 'Mazak', qty: '1' },
+    { type: 'Power Press', spec: '50T', make: 'Digvijay', qty: '4' },
+    { type: 'Pneumatic Press', spec: '75T', make: 'Milap', qty: '3' },
+    { type: 'Pneumatic Press', spec: '110T', make: 'Milap', qty: '1' },
+    { type: 'Pneumatic Press', spec: '200T', make: 'Milap', qty: '4' },
+    { type: 'Pneumatic Press', spec: '300T', make: 'Milap', qty: '1' },
+    { type: 'Power Press', spec: '150T', make: 'Mankoo', qty: '1' },
+    { type: 'Power Press', spec: '30T', make: 'Local', qty: '2' },
+    { type: 'CNC Lathe', spec: 'Chuck 200mm', make: 'MacroTech', qty: '1' },
+    { type: 'CO2 Welding Machine', spec: '400A', make: 'Lincoln', qty: '2' },
+    { type: 'Projection Welding', spec: '20KVA', make: 'ARO', qty: '1' },
+    { type: 'Surface Grinding M/C', spec: '200×600 mm', make: 'Meco', qty: '1' },
+    { type: 'Lathe M/C', spec: 'Bed 3 Feet', make: 'Ganesh', qty: '1' },
+    { type: 'Radial Type Drilling Machine', spec: '25 mm', make: 'SP', qty: '1' },
+    { type: 'Bench Grinder M/C', spec: '0.75 HP', make: 'Ganesh', qty: '1' },
+    { type: 'M1tr', spec: '20KVA', make: 'JMC', qty: '1' },
+    { type: 'Jig Boring M/C', spec: '1400×2500 mm', make: 'JMC', qty: '1' },
 ];
 
 const unit2Equipment = [
-    { type: 'Hydraulic Press', spec: '1000T', make: 'Godrej', qty: '1' },
-    { type: 'Hydraulic Press', spec: '600T', make: 'Godrej', qty: '1' },
-    { type: 'Hydraulic Press', spec: '300T', make: 'Local', qty: '2' },
-    { type: 'CO2 Welding Machine', spec: '400A', make: 'Lincoln', qty: '4' },
-    { type: 'Spot Welding Machine', spec: '100KVA', make: 'ARO', qty: '2' },
+    { type: 'Pneumatic Press', spec: '1000T', make: 'Izac', qty: '1' },
+    { type: 'Pneumatic Press', spec: '800T', make: 'HMT', qty: '1' },
+    { type: 'Pneumatic Press', spec: '500T', make: 'Kaushik', qty: '1' },
+    { type: 'Pneumatic Press', spec: '350T', make: 'Kaushik', qty: '1' },
+    { type: 'Pneumatic Press', spec: '300T', make: 'Kaushik', qty: '3' },
 ];
 
 const utilityEquipment = [
-    { type: 'Overhead Crane', spec: '10 Ton', use: 'Unit-2', qty: '1' },
-    { type: 'Forklift', spec: '2 Ton', use: 'Unit-2', qty: '1' },
-    { type: 'Power Generator', spec: '20 KVA', use: 'Unit-1', qty: '1' },
-    { type: 'Power Generator', spec: '15 KVA', use: 'Unit-2', qty: '1' },
-    { type: 'Air Compressor', spec: '5 HP', use: 'Unit-1', qty: '1' },
+    { type: 'Overhead Crane', spec: '1 Ton', use: 'Unit-2', qty: '1 Ton' },
+    { type: 'Forklift', spec: '3 Ton', use: 'Unit-2', qty: '1' },
+    { type: 'Power Generator', spec: '110 KVA', use: 'Unit-1', qty: '1' },
+    { type: 'Power Generator', spec: '400 KVA', use: 'Unit-2', qty: '1' },
+    { type: 'Screw Compressor', spec: '15 HP', use: 'Unit-1', qty: '2' },
+    { type: 'Screw Compressor', spec: '50 HP', use: 'Unit-2', qty: '2' },
 ];
 
 const toolRoomEquipment = [
-    { type: 'Surface Grinding M/C', spec: '12x6 inch', make: 'ACE', qty: '1' },
-    { type: 'Lathe Machine', spec: '6ft', make: 'HMT', qty: '2' },
+    { type: 'Surface Grinding M/C', spec: '300x600 mm', make: 'Meco', qty: '1' },
+    { type: 'Lathe Machine', spec: '4ft', make: 'HMT', qty: '2' },
     { type: 'Radial Drilling Machine', spec: '32mm', make: 'Batliboi', qty: '1' },
-    { type: 'Milling Machine', spec: 'Vertical', make: 'HMT', qty: '1' },
     { type: 'Shaper Machine', spec: '12 inch', make: 'HMT', qty: '1' },
 ];
 
 const galleryItems = [
     {
-        title: "1000T Hydraulic Press",
+        title: "1000T Pneumatic Press",
         description: "High-tonnage precision pressing for large automotive components in Unit-2."
     },
     {
@@ -319,9 +328,9 @@ const InfrastructurePage = () => (
                     <div className="space-y-4">
                         {/* Spec List with Emojis & bg-gray-100 background */}
                         <div className="flex items-center space-x-4 bg-gray-100 rounded-md shadow-sm p-4"><span className="text-lg">🏭</span><div className="flex justify-between w-full"><span className="font-semibold text-gray-800">Specialization:</span><span className="text-right">Low Pressure Systems (LPS)</span></div></div>
-                        <div className="flex items-center space-x-4 bg-gray-100 rounded-md shadow-sm p-4"><span className="text-lg">📐</span><div className="flex justify-between w-full"><span className="font-semibold text-gray-800">Area:</span><span className="text-right">12,000 sq.ft</span></div></div>
+                        <div className="flex items-center space-x-4 bg-gray-100 rounded-md shadow-sm p-4"><span className="text-lg">📐</span><div className="flex justify-between w-full"><span className="font-semibold text-gray-800">Area:</span><span className="text-right">11,000 sq.ft</span></div></div>
                         <div className="flex items-center space-x-4 bg-gray-100 rounded-md shadow-sm p-4"><span className="text-lg">⚙️</span><div className="flex justify-between w-full"><span className="font-semibold text-gray-800">Max Pressing:</span><span className="text-right">Up to 300T</span></div></div>
-                        <div className="flex items-center space-x-4 bg-gray-100 rounded-md shadow-sm p-4"><span className="text-lg">🔨</span><div className="flex justify-between w-full"><span className="font-semibold text-gray-800">Key Focus:</span><span className="text-right">Precision Machining & Welded Assemblies</span></div></div>
+                        <div className="flex items-center space-x-4 bg-gray-100 rounded-md shadow-sm p-4"><span className="text-lg">🔨</span><div className="flex justify-between w-full"><span className="font-semibold text-gray-800">Key Focus:</span><span className="text-right">Deep draw stamping, precision Machining & Welded Assemblies</span></div></div>
                     </div>
                 </motion.div>
                 {/* Unit 2 - HPS */}

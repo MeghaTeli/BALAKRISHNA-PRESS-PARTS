@@ -46,7 +46,7 @@ const companyMilestones = [
     { year: '2022', title: 'Target achieved: 18 Cr', description: 'Annual sales target of ₹18 Crore achieved.', icon: <BarChart size={20} /> },
     { year: '2023', title: 'New HPS Plant', description: 'New plant installed for High Pressure System (HPS) components.', icon: <Factory size={20} /> },
     { year: '2024', title: 'Achieved Target: 40 Cr', description: 'Annual sales target of ₹40 Crore achieved.', icon: <BarChart size={20} /> },
-    { year: '2025', title: 'Target: ERP & 50 Cr Sales', description: 'Target: ERP Installation and ₹50 Crore sales.', icon: <Ruler size={20} /> },
+    { year: '2025', title: 'Installed: ERP ', description: 'ERP System installed .', icon: <Ruler size={20} /> },
     { year: '2028', title: 'Target: New Product & 100 Cr Sales', description: 'Target: New Product Added & ₹100 Crore sales.', icon: <Users size={20} /> },
     { year: '2030', title: 'Target: Export Business', description: 'Target to start Export Business.', icon: <Building size={20} /> }
 ];
@@ -408,7 +408,7 @@ const AboutUsPage = () => (
                 >
                     <h3 className="text-4xl font-bold text-gray-800">Engineering Excellence, Certified Trust.</h3>
                     <p className="text-lg text-gray-600">
-                        Founded in 2009, Balakrishna Press Parts has grown into a leading manufacturer of sheet metal pressings, machined parts, and welded assemblies. Our success is built on a dual-facility model: **Unit-1 (LPS)** focuses on low-pressure systems and precision machining, while our newer, larger **Unit-2 (HPS)** specializes in high-pressure systems and heavy-gauge stamping up to **1000T**.
+                        Founded in 2009, Balakrishna Press Parts has grown into a leading manufacturer of sheet metal stamping, machined parts, and welded assemblies. Our success is built on a dual-facility model: **Unit-1 (LPS)** focuses on low-pressure systems and precision machining, while our newer, larger **Unit-2 (HPS)** specializes in high-pressure systems and heavy-gauge stamping up to **1000T**.
                     </p>
                     <p className="text-lg text-gray-600">
                         We are proudly certified under **IATF 16949:2016** and **ISO 9001:2015**, reflecting our unwavering commitment to world-class quality management and continuous process improvement.
